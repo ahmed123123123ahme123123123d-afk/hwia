@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>المحمدي للمقاولات | Al-Mohamady Contracting</title>
+
+  
+  <meta name="description" content="المحمدي للمقاولات - تصميم مباني، كباري، وتشطيبات | Turnkey construction, bridges, finishing." />
+  <meta name="keywords" content="مقاولات, بناء, كباري, تشطيبات, المحمدي, Cairo, contracting" />
+  <meta name="theme-color" content="#b5872b" />
+
+  
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:title" content="المحمدي للمقاولات | Al-Mohamady Contracting" />
+  <meta property="og:description" content="تصميم وتنفيذ مشاريع سكنية، كباري وتشطيبات مع إدارة جودة وتوريد مواد." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80" />
+  <meta property="og:url" content="https://example.com" />
+
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="المحمدي للمقاولات | Al-Mohamady Contracting" />
+  <meta name="twitter:description" content="تصميم وتنفيذ مشاريع سكنية، كباري وتشطيبات مع إدارة جودة وتوريد مواد." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80" />
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"المحمدي للمقاولات",
+    "alternateName":"Al-Mohamady Contracting",
+    "url":"https://example.com",
+    "logo":"https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=512&q=80",
+    "sameAs":[
+      "https://www.facebook.com/almohamady.contracting",
+      "https://wa.me/201000000000"
+    ],
+    "contactPoint":[
+      {
+        "@type":"ContactPoint",
+        "telephone":"+201000000000",
+        "contactType":"customer service",
+        "areaServed":"EG",
+        "email":"info@almohamady.com"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    
+    
+    :root{
+      --gold: #b5872b;
+      --gold-2: #c9a24a;
+      --bg: #f6f7f8;
+      --card: #ffffff;
+      --muted: #6b6b6b;
+      --dark: #1f1f23;
+      --accent: #2f4f4f;
+      --ok: #2f8f2f;
+      --danger: #b82e2e;
+      --container: 1200px;
+      --rounded: 14px;
+      --shadow-1: 0 6px 20px rgba(16,16,24,0.06);
+      --shadow-2: 0 18px 40px rgba(16,16,24,0.10);
+      --ring: 0 0 0 3px rgba(181,135,43,.25);
+      --focus: 2px solid rgba(181,135,43,.55);
+      --transition: 220ms cubic-bezier(.2,.7,.2,1);
+    }
+
+    
+    *,*::before,*::after{box-sizing:border-box}
+    *{margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:var(--bg);
+      color:var(--dark);
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+      padding-bottom:96px; 
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+    :focus-visible{outline:var(--focus);border-radius:10px}
+
+    
+    .skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:fixed;left:16px;top:16px;width:auto;height:auto;background:#fff;color:#000;padding:10px 14px;border-radius:12px;z-index:10000;box-shadow:var(--shadow-1)}
+
+
+    .wrap{max-width:var(--container);margin:28px auto;padding:24px}
+
+    header{position:sticky;top:0;background:linear-gradient(0deg, rgba(255,255,255,.95), rgba(255,255,255,.95));backdrop-filter:saturate(160%) blur(4px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;border-radius:14px;box-shadow:0 0 0 1px rgba(0,0,0,.03);z-index:999}
+    .header-left{display:flex;align-items:center;gap:14px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:84px;height:84px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--gold),var(--gold-2));border-radius:14px;box-shadow:0 8px 24px rgba(181,135,45,0.12)}
+    .logo svg{width:58px;height:58px}
+    .brand h1{font-size:18px;font-weight:900;letter-spacing:0.3px}
+    .brand p{font-size:12px;color:var(--muted);margin-top:4px}
+
+    nav{display:flex;align-items:center;gap:18px}
+    .nav-links{display:flex;gap:8px;flex-wrap:wrap}
+    .nav-links a{padding:8px 12px;border-radius:10px;font-weight:800;color:var(--dark);transition:background var(--transition), transform var(--transition)}
+    .nav-links a:hover{background:rgba(0,0,0,0.04);transform:translateY(-1px)}
+    .nav-links a[aria-current="page"]{background:linear-gradient(90deg,var(--gold),var(--gold-2));color:white}
+
+    .lang-switch{display:flex;gap:8px;align-items:center}
+    .lang-btn{cursor:pointer;padding:8px 12px;border-radius:10px;background:var(--card);box-shadow:0 3px 8px rgba(0,0,0,0.04);border:1px solid rgba(0,0,0,0.04);font-weight:800;transition:transform var(--transition)}
+    .lang-btn[aria-pressed="true"]{background:linear-gradient(180deg,#fff,#f7f7f7);box-shadow:0 6px 16px rgba(0,0,0,.06)}
+    .lang-btn:hover{transform:translateY(-1px)}
+
+    
+    .hero{margin-top:22px;background:linear-gradient(180deg, rgba(255,255,255,0.65), rgba(255,255,255,0.6));padding:28px;border-radius:14px;display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:center;box-shadow:var(--shadow-1)}
+    .hero .eyebrow{font-weight:900;color:var(--gold);margin-bottom:8px;letter-spacing:.2px}
+    .hero h2{font-size:28px;margin-bottom:10px;line-height:1.2}
+    .hero p{color:var(--muted);margin-bottom:18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--gold),var(--gold-2));color:white;padding:12px 18px;border-radius:12px;font-weight:900;box-shadow:0 12px 30px rgba(181,135,45,0.18)}
+    .btn-ghost{background:transparent;border:1px solid rgba(31,31,35,0.08);padding:12px 18px;border-radius:12px;font-weight:800}
+
+    .hero-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow-1)}
+    .stats{display:flex;gap:12px;justify-content:space-between;margin-top:12px}
+    .stat{flex:1;text-align:center}
+    .stat strong{display:block;font-size:20px}
+
+
+    .section-title{font-size:20px;font-weight:900;margin-bottom:10px}
+    .services{margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow-1);transition:transform var(--transition), box-shadow var(--transition)}
+    .service:hover{transform:translateY(-3px);box-shadow:var(--shadow-2)}
+    .service h3{margin-top:10px;margin-bottom:8px}
+    .service p{color:var(--muted);font-size:14px}
+
+    
+    .projects{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .project{background:linear-gradient(180deg,#fff,#fbfbfb);border-radius:12px;overflow:hidden;box-shadow:0 10px 32px rgba(16,16,24,0.04);transition:transform .28s}
+    .project:hover{transform:translateY(-6px)}
+    .project .thumb{height:220px;background:#f3f3f3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .project .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .project .body{padding:14px}
+    .project .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .badge{background:rgba(0,0,0,.06);padding:6px 10px;border-radius:10px;font-size:12px;color:#444}
+
+    
+    .about{margin-top:22px}
+    .contact{margin-top:18px;display:grid;grid-template-columns:1fr 420px;gap:20px}
+    .contact form{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow-1)}
+    .field{margin-bottom:10px}
+    label{display:block;margin-bottom:6px;font-weight:800}
+    input,textarea,select{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);font-family:inherit;transition:box-shadow var(--transition), border-color var(--transition)}
+    input:focus,textarea:focus,select:focus{box-shadow:var(--ring);border-color:var(--gold)}
+    textarea{min-height:120px;resize:vertical}
+
+    .success{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(47,143,47,.08);color:#1e6621;border:1px solid rgba(47,143,47,.2);font-weight:700}
+    .error{display:none;margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(184,46,46,.08);color:#7c1d1d;border:1px solid rgba(184,46,46,.2);font-weight:700}
+
+    
+    .extras{margin-top:22px;display:grid;grid-template-columns:2fr 1fr;gap:16px}
+    .testimonials,.faq{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow-1)}
+    .quote{background:linear-gradient(180deg,#fff,#f9f9f9);border-radius:12px;padding:14px;margin-bottom:12px}
+    .quote strong{display:block;margin-bottom:6px}
+    .qa{border-bottom:1px solid rgba(0,0,0,.06);padding:10px 0}
+    .qa:last-child{border-bottom:none}
+
+    .cta-bar{margin-top:18px;background:linear-gradient(90deg, rgba(181,135,43,.12), rgba(201,162,74,.12));padding:14px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+
+    
+    footer{margin-top:28px;padding:22px;border-radius:12px;background:linear-gradient(0deg, rgba(31,31,35,0.02), rgba(31,31,35,0.02));display:flex;justify-content:space-between;align-items:center}
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .socials a{padding:10px;border-radius:10px;background:var(--card);box-shadow:0 3px 8px rgba(0,0,0,0.03);font-weight:800}
+
+    
+    .fab-row{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:999}
+    .fab{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;box-shadow:0 10px 30px rgba(31,31,35,0.12);background:var(--card);cursor:pointer;font-weight:800;border:none}
+    .fab--wa{background:linear-gradient(180deg,#25D366,#128C7E);color:white}
+    .fab--mail{background:linear-gradient(180deg,#4a90e2,#2d6fb5);color:white}
+    .fab--print{background:linear-gradient(180deg,#f3c06b,#b5872b);color:white}
+    .fab svg{width:26px;height:26px}
+
+    
+    .lang-en [lang="ar"], .lang-ar [lang="en"]{display:none}
+    .lang-en{direction:ltr;font-family:'Montserrat',sans-serif}
+    .lang-ar{direction:rtl}
+
+    
+    @media print{
+      body{background:white;color:#000;padding:0}
+      header, .cta, .nav-links, .fab-row, footer, .hero-card, .socials, .cta-bar {display:none !important}
+      .wrap{max-width:100%;padding:0;margin:0}
+      .project .thumb{height:140px}
+      a:after{content: " (" attr(href) ")";font-size:10px}
+      img{max-width:100%}
+      .services,.projects{grid-template-columns:repeat(2,1fr) !important}
+    }
+
+    
+    @media (max-width:1100px){
+      .hero{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .projects{grid-template-columns:repeat(2,1fr)}
+      .extras{grid-template-columns:1fr}
+    }
+    @media (max-width:650px){
+      header{flex-direction:column;align-items:stretch}
+      .brand h1{font-size:16px}
+      .nav-links{flex-wrap:wrap}
+      .services,.projects{grid-template-columns:1fr}
+    }
+
+    .muted{color:var(--muted)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+    .reveal {opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+    .reveal.show {opacity:1;transform:none}
+  </style>
+</head>
+<body class="lang-ar">
+  
+  <a href="#home" class="skip-link"><span lang="ar">تخطي إلى المحتوى</span><span lang="en">Skip to content</span></a>
+
+  <div class="wrap">
+    
+    <header id="top" role="banner" aria-label="Top Header">
+      <div class="header-left">
+        <div class="brand" role="img" aria-label="Al-Mohamady logo">
+          <div class="logo" aria-hidden="true">
+            
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="gA" x1="0" x2="1">
+                  <stop offset="0" stop-color="#b5872b"/>
+                  <stop offset="1" stop-color="#c9a24a"/>
+                </linearGradient>
+              </defs>
+              <rect x="10" y="30" width="20" height="50" rx="3" fill="rgba(255,255,255,0.08)"/>
+              <rect x="40" y="18" width="18" height="62" rx="3" fill="rgba(255,255,255,0.08)"/>
+              <rect x="68" y="36" width="18" height="46" rx="3" fill="rgba(255,255,255,0.08)"/>
+              <path d="M8 70 Q30 18 50 70 Q70 18 92 70 L92 84 L8 84 Z" fill="url(#gA)" opacity="0.98"/>
+            </svg>
+          </div>
+          <div>
+            <h1>المحمدي للمقاولات</h1>
+            <p class="muted"><span lang="ar">تصميم مباني • كباري • تشطيبات</span><span lang="en">Buildings • Bridges • Finishing</span></p>
+          </div>
+        </div>
+      </div>
+
+      <nav aria-label="Main" role="navigation">
+        <div class="nav-links" role="menubar" aria-label="Site navigation">
+          <a href="#home" data-link aria-current="page"><span lang="ar">الرئيسية</span><span lang="en">Home</span></a>
+          <a href="#about" data-link><span lang="ar">من نحن</span><span lang="en">About</span></a>
+          <a href="#services" data-link><span lang="ar">خدماتنا</span><span lang="en">Services</span></a>
+          <a href="#projects" data-link><span lang="ar">مشاريع</span><span lang="en">Projects</span></a>
+          <a href="#contact" data-link><span lang="ar">تواصل</span><span lang="en">Contact</span></a>
+          <a href="#faq" data-link><span lang="ar">الأسئلة</span><span lang="en">FAQ</span></a>
+        </div>
+
+        <div class="lang-switch" role="tablist" aria-label="Language switch">
+          <button class="lang-btn" id="btn-ar" aria-pressed="true" type="button">عربي</button>
+          <button class="lang-btn" id="btn-en" aria-pressed="false" type="button">EN</button>
+        </div>
+      </nav>
+    </header>
+
+    
+    <main id="home" class="hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow" lang="ar">شريكك في البناء الفاخر</div>
+        <div class="eyebrow" lang="en">Your Partner in Premium Construction</div>
+        <h2 id="hero-title">
+          <span lang="ar">المحمدي للمقاولات — تصميم وتنفيذ بأعلى معايير الجودة</span>
+          <span lang="en">Al-Mohamady Contracting — Design & Execution with Premium Standards</span>
+        </h2>
+        <p>
+          <span lang="ar">نقدم حلول متكاملة في تصميم المباني، إنشاء الكباري، والتشطيبات الداخلية بخبرة سنوات في السوق.</span>
+          <span lang="en">We deliver turnkey solutions for building design, bridge construction and finishing with years of proven expertise.</span>
+        </p>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact"><span lang="ar">اطلب عرض سعر</span><span lang="en">Request Quote</span></a>
+          <a class="btn btn-ghost" href="#projects"><span lang="ar">مشاهدة المشاريع</span><span lang="en">View Projects</span></a>
+          <button class="btn btn-ghost" id="print-btn" type="button"><span lang="ar">طباعة</span><span lang="en">Print</span></button>
+        </div>
+
+        <div class="stats" aria-hidden="false">
+          <div class="stat">
+            <strong>120+</strong>
+            <div class="muted" lang="ar">مشروع ناجح</div>
+            <div class="muted" lang="en">Successful Projects</div>
+          </div>
+          <div class="stat">
+            <strong>25</strong>
+            <div class="muted" lang="ar">سنوات خبرة</div>
+            <div class="muted" lang="en">Years of Experience</div>
+          </div>
+          <div class="stat">
+            <strong>50+</strong>
+            <div class="muted" lang="ar">عملاء</div>
+            <div class="muted" lang="en">Clients</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-labelledby="contact-card">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div>
+            <div style="font-weight:900">اتصل الآن / Call Now</div>
+            <div class="muted"><a href="tel:+201000000000">+20 100 000 0000</a></div>
+          </div>
+          <div style="text-align:right">
+            <div style="font-weight:900">Office</div>
+            <div class="muted">Cairo, Egypt</div>
+          </div>
+        </div>
+        <div class="accent-line" style="height:6px;border-radius:12px;background:linear-gradient(90deg,var(--gold),var(--gold-2));width:140px;margin:10px 0" aria-hidden="true"></div>
+        <div style="margin-top:12px">
+          <div style="font-weight:900;margin-bottom:8px">خدمات مميزة / Premium Services</div>
+          <div class="muted">مشاريع تصميم وتنفيذ متكاملة مع إدارة جودة وتوريد مواد. / Turnkey projects with quality management and supply.</div>
+        </div>
+      </aside>
+    </main>
+
+    
+    <section id="services" aria-labelledby="services-title">
+      <h3 class="section-title" id="services-title">
+        <span lang="ar">خدماتنا</span>
+        <span lang="en">Our Services</span>
+      </h3>
+      <div class="services">
+        <div class="service">
+          <div style="font-size:26px;font-weight:900">🏗️</div>
+          <h3><span lang="ar">تصميم المباني</span><span lang="en">Building Design</span></h3>
+          <p><span lang="ar">نماذج معمارية وهندسية متكاملة مع مراعاة الاقتصاد في التكلفة.</span><span lang="en">Complete architectural & structural models with cost-efficiency.</span></p>
+        </div>
+        <div class="service">
+          <div style="font-size:26px;font-weight:900">🌉</div>
+          <h3><span lang="ar">إنشاء الكباري</span><span lang="en">Bridge Construction</span></h3>
+          <p><span lang="ar">فريق متخصص في أعمال الكباري والقواعد الخرسانية الثقيلة.</span><span lang="en">Specialized teams for bridgeworks and heavy concrete foundations.</span></p>
+        </div>
+        <div class="service">
+          <div style="font-size:26px;font-weight:900">🎨</div>
+          <h3><span lang="ar">التشطيبات</span><span lang="en">Finishing</span></h3>
+          <p><span lang="ar">تشطيبات داخلية وخارجية عالية الجودة — دهانات، بلاط، فرش داخلي.</span><span lang="en">High-quality interior & exterior finishing — paints, tiling, interiors.</span></p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" aria-labelledby="projects-title" class="projects-section">
+      <h3 class="section-title" id="projects-title">
+        <span lang="ar">أحدث مشاريعنا</span>
+        <span lang="en">Latest Projects</span>
+      </h3>
+
+      <div class="projects" role="list">
+
+        
+        <article class="project" role="listitem" aria-labelledby="proj1-title">
+          <div class="thumb" role="img" aria-label="مشروع سكني بالقاهرة">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1600&q=80" alt="مشروع سكني بالقاهرة - المباني السكنية الحديثة">
+          </div>
+          <div class="body">
+            <h4 id="proj1-title"><span lang="ar">مشروع سكني بالقاهرة</span><span lang="en">Cairo Residential Project</span></h4>
+            <p class="muted">
+              <span lang="ar">
+                تصميم وتنفيذ مجمع سكني حديث يضم 60 وحدة سكنية (شقق 2 & 3 غرف)، مناطق خضراء، موقف سيارات تحت الأرض، ومرافق خدماتية (مول صغير، صيدلية، وصالة رياضية).
+              </span>
+              <span lang="en">
+                Design & execution of a modern residential complex with 60 units (2 & 3 BR flats), landscaped areas, underground parking, and amenities (mall kiosk, gym).
+              </span>
+            </p>
+
+            <div class="meta" aria-hidden="false">
+              <span class="badge" lang="ar">إنشاء</span><span class="badge" lang="en">Construction</span>
+              <span class="badge">2024</span>
+              <span class="badge" lang="ar">القاهرة</span>
+            </div>
+
+            <div style="margin-top:10px;color:var(--muted);font-size:14px">
+              <strong lang="ar">تفاصيل المشروع:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="ar">نطاق الأعمال: هيكل خرسانى، واجهات، واجهات خارجية مكسوة، شبكات كهرباء وصرف صحي كاملة.</li>
+                <li lang="ar">مدة التنفيذ: 18 شهرًا (من بداية الحفر حتى التسليم).</li>
+                <li lang="ar">قيمة العقد: يتم الاتفاق عليها حسب مخرجات التصميم (تقدير أولي متاح عند الطلب).</li>
+                <li lang="ar">المقاول: المحمدي للمقاولات (إدارة مشروع، توريد مواد، تنفيذ).</li>
+              </ul>
+
+              <strong lang="en">Project details:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="en">Scope: RC structure, external facades, MEP works, full finishing.</li>
+                <li lang="en">Timeline: approx. 18 months (excavation → handover).</li>
+                <li lang="en">Budget: available upon request after schematic design.</li>
+              </ul>
+            </div>
+
+            <p style="margin-top:10px"><a href="projects/cairo-residential.html">تفاصيل المشروع</a> / <a href="projects/cairo-residential-en.html">Project Details</a></p>
+          </div>
+        </article>
+
+        
+        <article class="project" role="listitem" aria-labelledby="proj2-title">
+          <div class="thumb" role="img" aria-label="كوبري بتصميم حديث">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?w=1600&q=80" alt="كوبري بتصميم حديث - هيكل خرسانى">
+          </div>
+          <div class="body">
+            <h4 id="proj2-title"><span lang="ar">كوبري بتصميم حديث</span><span lang="en">Modern Bridge Design</span></h4>
+            <p class="muted">
+              <span lang="ar">مشروع كوبري لتقليل الازدحام وفتح محور جديد يربط منطقتين رئيسيتين، يشمل أساسات عميقة، أعمدة خرسانية وجسور علوية معدنية/خرسانية حسب القطاع.</span>
+              <span lang="en">Bridge project to relieve traffic and open a new corridor connecting two key districts; deep foundations, reinforced concrete piers and superstructure works.</span>
+            </p>
+
+            <div class="meta">
+              <span class="badge" lang="ar">جسور</span><span class="badge" lang="en">Bridge</span>
+              <span class="badge">2023</span>
+              <span class="badge" lang="ar">محور الازدحام</span>
+            </div>
+
+            <div style="margin-top:10px;color:var(--muted);font-size:14px">
+              <strong lang="ar">تفاصيل المشروع:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="ar">نطاق الأعمال: أعمال أساسات عميقة (CPA/Boreholes)، أعمدة، كمرات، طبقات أسفلتية، أعمال تصريف، وأعمال عزل.</li>
+                <li lang="ar">مدة التنفيذ: 14 شهرًا مع مراحل تشغيل جزئى للطريق.</li>
+                <li lang="ar">معايير السلامة: فحوص حمل دورية، اختبارات جودة خرسانية وصلابة، مراقبة تشوهات.</li>
+                <li lang="ar">عميل المشروع: جهة حكومية / هيئة طرق.</li>
+              </ul>
+
+              <strong lang="en">Project details:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="en">Scope: deep foundations, piers, deck, waterproofing, and surfacing.</li>
+                <li lang="en">Timeline: 14 months with staged traffic openings.</li>
+                <li lang="en">Safety: load tests, QC concrete testing and monitoring systems.</li>
+              </ul>
+            </div>
+
+            <p style="margin-top:10px"><a href="projects/bridge-modern.html">تفاصيل المشروع</a> / <a href="projects/bridge-modern-en.html">Project Details</a></p>
+          </div>
+        </article>
+
+        
+        <article class="project" role="listitem" aria-labelledby="proj3-title">
+          <div class="thumb" role="img" aria-label="تشطيبات مجمع تجاري">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=1600&q=80" alt="تشطيبات مجمع تجاري - الديكور الداخلي">
+          </div>
+          <div class="body">
+            <h4 id="proj3-title"><span lang="ar">مشروع تشطيبات لمجمع تجارى</span><span lang="en">Commercial Mall Finishing</span></h4>
+            <p class="muted">
+              <span lang="ar">أعمال تشطيبات داخلية وخارجية لمجمع تجارى يتضمن محلات، مطاعم، ومساحات عرض. شملت: حجر واجهات، جبس بورد، أنظمة إنارة، أرضيات رخامية وبلاط خاص.</span>
+              <span lang="en">Interior and exterior finishing works for a commercial mall: facades, gypsum partitions, lighting systems, marble floors and bespoke tiling.</span>
+            </p>
+
+            <div class="meta">
+              <span class="badge" lang="ar">تشطيبات</span><span class="badge" lang="en">Finishing</span>
+              <span class="badge">2025</span>
+              <span class="badge" lang="ar">المول - القاهرة</span>
+            </div>
+
+            <div style="margin-top:10px;color:var(--muted);font-size:14px">
+              <strong lang="ar">تفاصيل المشروع:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="ar">أعمال متناوبة ضمن جداول زمنية لضمان فتح محلات على مراحل (Phase Handover).</li>
+                <li lang="ar">استخدام مواد مقاومة للرطوبة ومواصفات تجارية عالية التحمل.</li>
+                <li lang="ar">ضمان على الأعمال لمدة 12 شهرًا حسب العقد.</li>
+              </ul>
+
+              <strong lang="en">Project details:</strong>
+              <ul style="margin-top:8px;padding-inline-start:18px;color:var(--muted)">
+                <li lang="en">Phased handovers to allow tenant fit-outs while construction continues.</li>
+                <li lang="en">Materials: moisture-resistant finishes and commercial-grade flooring.</li>
+                <li lang="en">Warranty: 12 months typical per contract terms.</li>
+              </ul>
+            </div>
+
+            <p style="margin-top:10px"><a href="projects/mall-finishing.html">تفاصيل المشروع</a> / <a href="projects/mall-finishing-en.html">Project Details</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h3 class="section-title" id="about-title"><span lang="ar">من نحن</span><span lang="en">About Us</span></h3>
+      <div style="background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow-1);margin-top:10px">
+        <p class="muted"><span lang="ar">المحمدي للمقاولات شركة رائدة في مجال البناء والتصميم. فريقنا يجمع مهندسين، استشاريين، وفنيين بخبرة طويلة في تنفيذ المشاريع سواء للقطاع الخاص أو الحكومي.</span>
+        <span lang="en">Al-Mohamady Contracting is a leading construction company. Our team includes engineers, consultants and skilled craftsmen with long experience in both private and governmental projects.</span></p>
+        <div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
+          <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:10px">
+            <strong><span lang="ar">رؤية</span><span lang="en">Vision</span></strong>
+            <div class="muted" style="margin-top:6px"><span lang="ar">التميّز في كل مشروع.</span><span lang="en">Excellence in every project.</span></div>
+          </div>
+          <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:10px">
+            <strong><span lang="ar">رسالة</span><span lang="en">Mission</span></strong>
+            <div class="muted" style="margin-top:6px"><span lang="ar">تقديم جودة وترشيد التكاليف لعملائنا.</span><span lang="en">Deliver quality and cost-efficiency to our clients.</span></div>
+          </div>
+          <div style="flex:1;min-width:220px;background:linear-gradient(180deg,#fff,#fbfbfb);padding:12px;border-radius:10px">
+            <strong><span lang="ar">قيم</span><span lang="en">Values</span></strong>
+            <div class="muted" style="margin-top:6px"><span lang="ar">الأمان، الدقة، الشفافية.</span><span lang="en">Safety, precision, transparency.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div>
+        <h3 class="section-title" id="contact-title"><span lang="ar">تواصل معنا</span><span lang="en">Contact Us</span></h3>
+        <p class="muted"><span lang="ar">معانا خطوة بخطوة من تصميم حتى تسليم المفتاح.</span><span lang="en">With us, step-by-step from design to turnkey delivery.</span></p>
+        <div style="display:flex;gap:12px;margin-top:14px;flex-wrap:wrap">
+          <div style="flex:1;min-width:180px;background:var(--card);padding:12px;border-radius:10px;box-shadow:var(--shadow-1)">
+            <strong>الهاتف / Phone</strong>
+            <div class="muted" style="margin-top:8px"><a href="tel:+201000000000">+20 100 000 0000</a></div>
+          </div>
+          <div style="flex:1;min-width:180px;background:var(--card);padding:12px;border-radius:10px;box-shadow:var(--shadow-1)">
+            <strong>البريد / Email</strong>
+            <div class="muted" style="margin-top:8px"><a href="mailto:info@almohamady.com">info@almohamady.com</a></div>
+          </div>
+          <div style="flex:1;min-width:180px;background:var(--card);padding:12px;border-radius:10px;box-shadow:var(--shadow-1)">
+            <strong>فيسبوك / Facebook</strong>
+            <div class="muted" style="margin-top:8px"><a href="https://www.facebook.com/almohamady.contracting" target="_blank" rel="noopener">facebook.com/almohamady.contracting</a></div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        
+        <form id="contact-form" onsubmit="return false;" novalidate aria-labelledby="contact-title">
+          <div class="field">
+            <label for="name"><span lang="ar">الاسم</span><span lang="en">Name</span></label>
+            <input id="name" name="name" type="text" placeholder="" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email"><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span></label>
+            <input id="email" name="email" type="email" placeholder="" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="service"><span lang="ar">الخدمة المطلوبة</span><span lang="en">Service</span></label>
+            <select id="service" name="service" required>
+              <option value="" selected>-- <span lang="ar">اختر</span><span lang="en">Choose</span> --</option>
+              <option value="design">تصميم مباني / Building Design</option>
+              <option value="bridge">إنشاء كباري / Bridge Construction</option>
+              <option value="finishing">تشطيبات / Finishing</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message"><span lang="ar">الرسالة</span><span lang="en">Message</span></label>
+            <textarea id="message" name="message" placeholder="" required></textarea>
+          </div>
+
+          <div style="display:flex;gap:10px;align-items:center;justify-content:flex-end">
+            <button class="btn btn-primary" id="send-btn" type="submit"><span lang="ar">إرسال</span><span lang="en">Send</span></button>
+            <button class="btn btn-ghost" id="reset-btn" type="reset"><span lang="ar">مسح</span><span lang="en">Reset</span></button>
+          </div>
+
+          <p class="muted" style="margin-top:10px;font-size:13px"><span lang="ar">سنرد في غضون 24 ساعة عمل.</span><span lang="en">We reply within 24 business hours.</span></p>
+          <div id="form-success" class="success" role="status" aria-live="polite"></div>
+          <div id="form-error" class="error" role="alert" aria-live="assertive"></div>
+        </form>
+      </aside>
+    </section>
+
+    
+    <section aria-labelledby="profile-title" style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+      <h3 id="profile-title" class="sr-only">Downloads</h3>
+      <a class="btn btn-ghost" href="/files/almohamady_profile_ar.pdf" target="_blank" rel="noopener"><span lang="ar">تحميل بروفايل الشركة (عربي)</span><span lang="en">Download Company Profile (AR)</span></a>
+      <a class="btn btn-ghost" href="/files/almohamady_profile_en.pdf" target="_blank" rel="noopener"><span lang="ar">تحميل بروفايل الشركة (إنجليزي)</span><span lang="en">Download Company Profile (EN)</span></a>
+    </section>
+
+    
+    <section class="extras" aria-label="Client feedback and questions">
+      <div class="testimonials">
+        <h3 class="section-title"><span lang="ar">قالوا عنّا</span><span lang="en">Testimonials</span></h3>
+        <div class="quote">
+          <strong>م. أحمد ش.</strong>
+          <p class="muted"><span lang="ar">التسليم كان في الموعد والجودة فوق المتوقّع.</span><span lang="en">Delivery on time and quality beyond expectations.</span></p>
+        </div>
+        <div class="quote">
+          <strong>م. سارة ع.</strong>
+          <p class="muted"><span lang="ar">تعامل احترافي وشفافية في كل خطوة.</span><span lang="en">Professional handling and transparency at every step.</span></p>
+        </div>
+      </div>
+      <div class="faq" id="faq" aria-labelledby="faq-title">
+        <h3 class="section-title" id="faq-title"><span lang="ar">الأسئلة الشائعة</span><span lang="en">FAQ</span></h3>
+        <div class="qa">
+          <strong><span lang="ar">ما مدة تنفيذ المشاريع المتوسطة؟</span><span lang="en">How long do medium projects take?</span></strong>
+          <p class="muted"><span lang="ar">من 3 إلى 6 أشهر وفق نطاق العمل.</span><span lang="en">Between 3 and 6 months depending on scope.</span></p>
+        </div>
+        <div class="qa">
+          <strong><span lang="ar">هل تقدّمون ضمانات؟</span><span lang="en">Do you provide warranties?</span></strong>
+          <p class="muted"><span lang="ar">نعم، حسب بنود العقد ونوع المشروع.</span><span lang="en">Yes, according to contract terms and project type.</span></p>
+        </div>
+      </div>
+    </section>
+
+
+    <aside class="cta-bar" aria-label="Quick call to action">
+      <div>
+        <strong><span lang="ar">جاهز لبدء مشروعك؟</span><span lang="en">Ready to start your project?</span></strong>
+        <div class="muted"><span lang="ar">تواصل معنا لعرض سعر مجاني خلال 24 ساعة عمل.</span><span lang="en">Contact us for a free quote within 24 business hours.</span></div>
+      </div>
+      <a class="btn btn-primary" href="https://wa.me/201000000000?text=%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AD%D9%85%D8%AF%D9%8A" target="_blank" rel="noopener">
+        <span lang="ar">راسلنا واتساب</span><span lang="en">Chat on WhatsApp</span>
+      </a>
+    </aside>
+
+    
+    <footer role="contentinfo">
+      <div>
+        <div style="font-weight:900">المحمدي للمقاولات</div>
+      </div>
+      <div class="socials">
+        <a href="https://www.facebook.com/almohamady.contracting" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="mailto:info@almohamady.com" aria-label="Email">Email</a>
+        <a href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </footer>
+  </div>
+
+  
+  <div class="fab-row" aria-hidden="false">
+    <a class="fab fab--wa" href="https://wa.me/201000000000?text=%D8%B3%D8%A7%D9%84%D9%85" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339-13.4 210.2-32.3 121.1 28.3S-14.3 230.2 26.6 340.8L0 480l144.6-37.4c106 56.8 238.6 17.4 296.2-88.5c57.7-105.8 18.2-238.4-59.9-257zM223.8 392c-46.6 0-90.8-18.1-123.9-51.2c-33.1-33.1-51.2-77.3-51.2-123.9c0-46.6 18.1-90.8 51.2-123.9c33.1-33.1 77.3-51.2 123.9-51.2c46.6 0 90.8 18.1 123.9 51.2c33.1 33.1 51.2 77.3 51.2 123.9c0 46.6-18.1 90.8-51.2 123.9C314.6 373.9 270.4 392 223.8 392z"/></svg>
+    </a>
+    <a class="fab fab--mail" href="mailto:info@almohamady.com?subject=Inquiry%20from%20Website" title="Email" aria-label="Email">
+    
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M467 61H45C20 61 0 81 0 106v300c0 25 20 45 45 45h422c25 0 45-20 45-45V106c0-25-20-45-45-45zm0 60v34L256 278 45 155v-34h422zM45 406V206l211 123 211-123v200H45z"/></svg>
+    </a>
+    <button class="fab fab--print" id="fab-print" title="Print" aria-label="Print" type="button">
+    
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><path fill="currentColor" d="M384 0H128v128h256V0zM128 352H64v160h96V352h-32zM448 160H64c-35.2 0-64 28.8-64 64v96h64v64h96v-64h192v64h96v-64h64v-96c0-35.2-28.8-64-64-64z"/></svg>
+    </button>
+  </div>
+
+  <script>
+    
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from((root||document).querySelectorAll(sel));
+
+
+    (function setYear(){
+      try {
+        const y = new Date().getFullYear();
+        
+        const el = document.getElementById('year');
+        if(el) el.textContent = y;
+      } catch(e) { /* ignore */ }
+    })();
+
+    
+    const header = $('header');
+    const onScroll = () => {
+      if(window.scrollY > 6) header.classList.add('header-shadow');
+      else header.classList.remove('header-shadow');
+    };
+    document.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    const btnAr = document.getElementById('btn-ar');
+    const btnEn = document.getElementById('btn-en');
+    const bodyEl = document.body;
+
+    function setLang(lang){
+      try { localStorage.setItem('lang', lang); } catch(e) {}
+      if(lang==='ar'){
+        bodyEl.classList.remove('lang-en');
+        bodyEl.classList.add('lang-ar');
+        document.documentElement.setAttribute('lang','ar');
+        document.documentElement.setAttribute('dir','rtl');
+        if(btnAr) btnAr.setAttribute('aria-pressed','true');
+        if(btnEn) btnEn.setAttribute('aria-pressed','false');
+      } else {
+        bodyEl.classList.remove('lang-ar');
+        bodyEl.classList.add('lang-en');
+        document.documentElement.setAttribute('lang','en');
+        document.documentElement.setAttribute('dir','ltr');
+        if(btnAr) btnAr.setAttribute('aria-pressed','false');
+        if(btnEn) btnEn.setAttribute('aria-pressed','true');
+      }
+    }
+    if(btnAr && btnEn){
+      btnAr.addEventListener('click',()=>setLang('ar'));
+      btnEn.addEventListener('click',()=>setLang('en'));
+    }
+    const savedLang = (()=>{ try { return localStorage.getItem('lang'); } catch(e){return null;} })() || 'ar';
+    setLang(savedLang);
+
+    
+    [btnAr, btnEn].forEach(btn=>{ if(!btn) return; btn.addEventListener('keydown', (e)=>{ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); btn.click(); } }); });
+
+    const sections = ['home','about','services','projects','contact','faq'];
+    const links = $$('[data-link]');
+    links.forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+
+    
+    const sectionEls = sections.map(id=>document.getElementById(id)).filter(Boolean);
+    if('IntersectionObserver' in window && sectionEls.length){
+      const observer = new IntersectionObserver((entries)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            const id = entry.target.id;
+            links.forEach(a=>{
+              const isCurrent = a.getAttribute('href').slice(1)===id;
+              a.setAttribute('aria-current', isCurrent ? 'page' : 'false');
+            });
+          }
+        });
+      },{root:null,threshold:.48});
+      sectionEls.forEach(el=> observer.observe(el));
+    }
+
+    const printBtn = document.getElementById('print-btn');
+    const fabPrint = document.getElementById('fab-print');
+    if(printBtn) printBtn.addEventListener('click', ()=> window.print());
+    if(fabPrint) fabPrint.addEventListener('click', ()=> window.print());
+
+    
+    function revealOnScroll(){
+      const els = $$('.reveal');
+      const vh = window.innerHeight;
+      els.forEach(el=>{
+        const rect = el.getBoundingClientRect();
+        if(rect.top < vh - 80) el.classList.add('show');
+      });
+    }
+    window.addEventListener('scroll', revealOnScroll, { passive: true });
+    window.addEventListener('resize', revealOnScroll);
+    
+    revealOnScroll();
+
+
+    const contactForm = document.getElementById('contact-form');
+    const successEl = document.getElementById('form-success');
+    const errorEl = document.getElementById('form-error');
+    const smsNumber = "054548555"; 
+
+    function isMobileDevice() {
+      return /Mobi|Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || '');
+    }
+
+    function validateEmail(email){
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    if(contactForm){
+      contactForm.addEventListener('submit', function(e){
+        e.preventDefault();
+        successEl.style.display = 'none';
+        errorEl.style.display = 'none';
+
+        const fd = new FormData(contactForm);
+        const name = (fd.get('name')||'').trim();
+        const email = (fd.get('email')||'').trim();
+        const service = (fd.get('service')||'').trim();
+        const message = (fd.get('message')||'').trim();
+
+        const isAr = document.body.classList.contains('lang-ar');
+
+        if(!name || !email || !service || !message){
+          errorEl.textContent = isAr ? 'من فضلك املأ كل الحقول المطلوبة.' : 'Please fill in all required fields.';
+          errorEl.style.display = 'block';
+          return;
+        }
+        if(!validateEmail(email)){
+          errorEl.textContent = isAr ? 'صيغة البريد الإلكتروني غير صحيحة.' : 'Invalid email format.';
+          errorEl.style.display = 'block';
+          return;
+        }
+
+        const bodyTextAr = `الاسم: ${name}%0Aالبريد: ${email}%0Aالخدمة: ${service}%0Aالرسالة: ${message}`;
+        const bodyTextEn = `Name: ${name}%0AEmail: ${email}%0AService: ${service}%0AMessage: ${message}`;
+        const bodyText = document.body.classList.contains('lang-ar') ? bodyTextAr : bodyTextEn;
+
+        const smsScheme1 = `sms:${smsNumber}?body=${bodyText}`; 
+        const smsScheme2 = `sms:${smsNumber}&body=${bodyText}`; 
+        const whatsappNumberFull = "201000000000";
+        const whatsappLink = `https://wa.me/${whatsappNumberFull}?text=${bodyText}`;
+
+        
+        if(isMobileDevice()){
+          try {
+           
+            window.location.href = smsScheme1;
+          
+            successEl.textContent = isAr ? '✅ تم فتح تطبيق الرسائل، الرجاء إرسال الرسالة من تطبيق الرسائل.' : '✅ SMS app opened — please send the message from your messaging app.';
+            successEl.style.display = 'block';
+            contactForm.reset();
+            return;
+          } catch(err){
+           
+            try {
+              window.location.href = smsScheme2;
+              successEl.textContent = isAr ? '✅ تم فتح تطبيق الرسائل، الرجاء إرسال الرسالة من تطبيق الرسائل.' : '✅ SMS app opened — please send the message from your messaging app.';
+              successEl.style.display = 'block';
+              contactForm.reset();
+              return;
+            } catch(err2){
+
+            }
+          }
+        }
+
+      
+        successEl.innerHTML = isAr
+          ? `✅ تم استلام رسالتك. (محاكاة إرسال إلى ${smsNumber}). يمكنك أيضًا <a href="${whatsappLink}" target="_blank" rel="noopener">إرسال عبر واتساب</a>.`
+          : `✅ Your message has been received (simulation to ${smsNumber}). You can also <a href="${whatsappLink}" target="_blank" rel="noopener">send via WhatsApp</a>.`;
+        successEl.style.display = 'block';
+        contactForm.reset();
+      });
+    }
+
+    
+    const resetBtn = document.getElementById('reset-btn');
+    if(resetBtn){
+      resetBtn.addEventListener('click', ()=>{
+        if(successEl){ successEl.style.display = 'none'; successEl.textContent = ''; }
+        if(errorEl){ errorEl.style.display = 'none'; errorEl.textContent = ''; }
+      });
+    }
+
+   
+    (function keyboardFocusOutline(){
+      function handleFirstTab(e){
+        if(e.key === 'Tab'){
+          document.body.classList.add('user-is-tabbing');
+          window.removeEventListener('keydown', handleFirstTab);
+        }
+      }
+      window.addEventListener('keydown', handleFirstTab);
+    })();
+
+   
+    (function lazyLoadImages(){
+      const imgs = $$('img[loading="lazy"]');
+      if('IntersectionObserver' in window && imgs.length){
+        const imgObs = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if(entry.isIntersecting){
+              const img = entry.target;
+             
+              obs.unobserve(img);
+            }
+          });
+        }, {root: null, threshold: 0.1});
+        imgs.forEach(i => imgObs.observe(i));
+      }
+    })();
+
+    $$('a[href^="tel:"]').forEach(a=>{
+      a.setAttribute('role','link');
+      a.addEventListener('keydown', e=>{
+        if(e.key === 'Enter'){ a.click(); }
+      });
+    });
+
+  </script>
+</body>
+</html>
